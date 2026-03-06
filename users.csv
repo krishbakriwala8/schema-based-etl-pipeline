@@ -1,0 +1,6 @@
+user_id,name,age,email,signup_date
+1,Alice,30,alice@example.com,2023-01-15
+2,Bob,25,bob@example.com,2023-02-20
+3,Charlie,invalid_age,charlie@example.com,2023-03-10
+4,,40,david@example.com,2023-04-01
+5,Eve,35,eve_at_example.com,2023-05-12
